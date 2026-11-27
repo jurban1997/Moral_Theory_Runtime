@@ -1,19 +1,22 @@
 # Project feedback digest
 
-This digest records feedback on Objective-Based Systems Ethics, the evidence behind it, and mitigation options. Use the [feedback form](https://github.com/jurban1997/Moral_Theory_Runtime/issues/new?template=project-feedback.yml) to suggest a change or contribute a counterexample. See the [feedback workflow](feedback-workflow.md) for assessment and publication criteria.
+This digest records feedback on Objective-Based Systems Ethics, the evidence behind it, and mitigation options. The feedback workflow describes how feedback is assessed and published.
 
 ## Coverage
 
-Baseline established November 27, 2026.
+Coverage check: November 27, 2026.
 
-- GitHub issues and comments are the initial public intake source. The baseline check found zero issues.
-- Direct interview and walkthrough notes enter through the maintainer's intake process.
-- Public social coverage begins as launch posts are registered.
+- GitHub: the collected snapshot contained zero issues and zero comments.
+- Bluesky: one project thread was inspected; it had zero visible replies. No inspected threads were incomplete or unavailable.
+- Direct submissions: no intake notes were available.
+- LinkedIn and X: comments require a maintainer handoff; they were not independently checked in this collection. Their comment counts are unknown.
+
+These results describe the available sources and do not establish that there is no feedback elsewhere.
 
 ## Findings and mitigation options
 
-There are no cataloged findings at baseline. Each published entry includes the claim, assessment and uncertainty, impact, mitigation options and trade-offs, verification step, and current status.
+There are no cataloged findings. Each future published entry will include the claim, assessment and uncertainty, impact, mitigation options and trade-offs, verification step, and current status.
 
 ## Decisions and outcomes
 
-There are no feedback decisions at baseline.
+There are no recorded feedback decisions.
