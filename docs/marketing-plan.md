@@ -30,11 +30,21 @@ The maintainer chooses the spokesperson, approves copy, and publishes or replies
 | --- | --- | --- |
 | GitHub | Keep the README as the landing page. Link the short guide and publish examples and changes there. | Use the issue form for direct submissions and collect comments on feedback issues. |
 | LinkedIn | Share a worked decision with a trade-off practitioners can critique. | Register each post. If the replies require a login, hand off the public permalink and a de-identified note. |
+| X | Share one concise claim or counterexample with the worked-case link. | Register the post URL and hand off de-identified replies until a verified read connection is available. |
 | Bluesky | Use a short thread with a scenario, recommendation, and key uncertainty. | Register each public post URL and collect visible replies through the public thread endpoint. |
 | Reddit and practitioner forums | Participate where community rules permit and a worked case answers an existing question. | Register each thread. Use permitted public access or a maintainer handoff when comments require a connection. |
 | Direct interviews and walkthroughs | Invite practitioners and critics to work through one case. | Record a de-identified case, the reasoning or observed difficulty, and permission to publish a paraphrase. Hand the note to the maintainer for Hermes intake. |
 
 Register the exact post URL and channel after publishing. A reply can be handed off directly if the parent thread is inaccessible. For Bluesky thread access, use the [public AppView API](https://docs.bsky.app/docs/api/app-bsky-feed-get-post-thread).
+
+## Where to expand
+
+Start with LinkedIn for professional contacts and Bluesky for public critique that Hermes can track. Use X for a concise recap and a request for counterexamples. Compare specific critiques and completed walkthroughs by channel after four weeks.
+
+- **EA Forum.** Try one original case about long-term consequences or explicitly compare the framework with a competing view. Invite disagreement on a single assumption. Follow the forum's disclosure policy and add the resulting thread to the source register. [Forum norms](https://forum.effectivealtruism.org/s/s5zDhfyRPvrpeuRf8/p/yND9aGJgobm5dEXqF)
+- **Partnership on AI and GovAI.** Read their work on assurance and governance. Use it to identify suitable workshops, public calls, and individual reviewers for a targeted assessment walkthrough. Log solicited feedback through direct intake. [Partnership on AI](https://partnershiponai.org/) · [GovAI](https://www.governance.ai/)
+- **Reddit.** Select one community discussing a problem addressed by the worked example. Read its rules and join an existing substantive discussion before proposing a standalone post. Register the thread and capture replies when accessible. [Reddit community guidance](https://redditinc.com/hubfs/Reddit%20Inc/Content/[2025]%20Reddit%20Pro%27s%20organic%20playbook.pdf)
+- **Hacker News.** Consider a human-written technical article as an ordinary submission. Save Show HN for something people can try, such as a runnable assessment worksheet or prototype. Capture comments via the specific thread. [HN guidelines](https://news.ycombinator.com/newsguidelines.html) · [Show HN guidelines](https://news.ycombinator.com/showhn.html)
 
 ## Direct feedback prompts
 

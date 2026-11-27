@@ -54,3 +54,7 @@ The maintainer can hand feedback to Novus and ask it to put the de-identified no
 - sources.tsv holds registered social threads. Add one line per thread with the channel, public post URL, and optional label, separated by tabs. Use lowercase channel names such as bluesky, linkedin, or reddit.
 - intake/ accepts one Markdown note per handoff. Include the event date, channel, affected item, case, reasoning, and publication permission. For a manual social handoff, include the public permalink privately.
 - catalog.md holds assessment and mitigation records. Hermes maintains it and reports material coverage changes in the public digest.
+
+- profiles.tsv records the approved account profiles. The collector discovers recent Bluesky posts mentioning the project, follows registered Bluesky threads, and retains discovered thread IDs across runs.
+- public-input.json is the private collector snapshot. It includes source coverage and the current public GitHub and Bluesky inputs. The daily job reads this snapshot and the intake notes before updating the catalog.
+- LinkedIn and X comments enter through a de-identified maintainer handoff until read access is verified. A public profile may load while replies remain unavailable. [LinkedIn API permissions](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/network-update-social-actions) · [X API](https://docs.x.com/)
