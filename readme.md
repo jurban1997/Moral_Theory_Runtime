@@ -3,6 +3,8 @@
 **This project was generated in collaboration with multiple LLMs but was highly orchestrated by the human author.  It has been posted on GitHub so that supporting components can be developed independently by the community.
 It is modular, enabling a structured approach to a complex system.  The author encourages collaboration on improving the components. Ultimately this can be used as a specification for a software-based architecture.**
 
+For a quick overview, see [How Objective-Based Systems Ethics Works](Short_Description_of_an_Objective-Based_Systems_Ethics.md).
+
 ![Objective-Based Systems Ethics: Runtime Assessment Model. The diagram shows consequential world-transition evaluation, the three-tier flourishing hierarchy of Biosphere, Society, and Individual, a hybrid deployment pattern, and the seven-step moral assessment workflow.](media/Objective-Based_Systems_Ethics_Runtime_001.png)
 
 Audio: <a href="https://notebook.google.com/notebook/d7389f02-7c9d-48da-9548-0242d809f5fd/artifact/4ca52026-f1f5-46c8-9275-e7a710d7e862?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_" target="_blank" rel="noopener noreferrer">Brief Summary</a> · <a href="https://notebook.google.com/notebook/d7389f02-7c9d-48da-9548-0242d809f5fd/artifact/b9a038e5-22e0-4e75-949c-ac6f8d670d06?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_" target="_blank" rel="noopener noreferrer">Deep Dive</a>
