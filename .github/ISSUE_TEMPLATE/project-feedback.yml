@@ -1,0 +1,40 @@
+name: Project feedback
+description: Share a critique, worked case, or suggestion for Objective-Based Systems Ethics.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use de-identified examples and omit private information. Useful critiques may be paraphrased in the public feedback digest.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does this apply?
+      options:
+        - Framework or Foundational Axiom
+        - Assessment workflow
+        - Worked example or counterexample
+        - README or short guide
+        - Outreach or communication
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you observe?
+      description: Name the section or assessment step and describe the problem, insight, or counterexample.
+    validations:
+      required: true
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: What supports your observation?
+      description: Describe your reasoning, a concrete case, or a source someone else can check.
+    validations:
+      required: true
+  - type: textarea
+    id: mitigation
+    attributes:
+      label: What change would you try?
+      description: Suggest a fix, a trade-off to consider, or a way to verify the improvement.

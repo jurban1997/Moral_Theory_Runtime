@@ -19,6 +19,10 @@ Summary Documents:
 - [Objective-Based Systems Ethics](Objective-Based_Systems_Ethics.md)
 - [Moral Theory Handout](Moral_Theory_Handout_Document_001.docx)
 
+## Contribute feedback
+
+[Share a critique or worked example](https://github.com/jurban1997/Moral_Theory_Runtime/issues/new?template=project-feedback.yml) or read the [feedback digest](docs/feedback-digest.md) for findings and proposed improvements.
+
 ## Why this system is currently needed
 
 Moral reasoning in consequential domains is still performed through informal judgment, inherited doctrine, or single-metric optimization — none of which produces reasoning that is inspectable, auditable, or computationally representable. That gap has become urgent:
