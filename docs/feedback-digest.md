@@ -1,6 +1,6 @@
 # Project feedback digest
 
-This digest records feedback on Objective-Based Systems Ethics, the evidence behind it, and mitigation options. The feedback workflow describes how feedback is assessed and published.
+This digest records feedback on Objective-Based Systems Ethics, the evidence behind it, and mitigation options. [Share feedback](https://github.com/jurban1997/Moral_Theory_Runtime/issues/new?template=project-feedback.yml) or see the [feedback workflow](feedback-workflow.md) for review and publication criteria.
 
 ## Coverage
 
